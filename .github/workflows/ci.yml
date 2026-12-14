@@ -8,10 +8,12 @@ on:
 permissions:
   contents: read
 
+# Type check, tests and the window build need no Mac, so they run on Linux (short queues). The macOS app itself is
+# built by the release workflow.
 jobs:
   check:
     name: Types, tests and build
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

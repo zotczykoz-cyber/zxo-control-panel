@@ -1,13 +1,23 @@
 name: Release
 
 # Pushing a tag such as v0.3.0 builds the app for Apple silicon and Intel Macs and attaches both disk images to the
-# GitHub release of that tag. The release notes are the matching section of CHANGELOG.md.
+# GitHub release of that tag. The release notes are the matching section of CHANGELOG.md. If GitHub has no macOS
+# runner free, start it again later from the Actions tab ("Run workflow" with the tag), or build locally with
+# `npm run dist` and upload the files with `gh release upload`.
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "The tag to build, for example v0.3.0"
+        required: true
 
 permissions:
   contents: write
+
+env:
+  TAG: ${{ inputs.tag || github.ref_name }}
 
 jobs:
   release:
@@ -15,6 +25,8 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -23,17 +35,17 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - name: Check that the tag matches package.json
-        run: test "v$(node -p 'require("./package.json").version')" = "$GITHUB_REF_NAME"
+        run: test "v$(node -p 'require("./package.json").version')" = "$TAG"
       - run: npm run dist -- --arch=arm64
       - run: npm run dist -- --arch=x64
       - name: Release notes from CHANGELOG.md
-        run: awk -v v="${GITHUB_REF_NAME#v}" '$0 ~ "^## \\[?"v"\\]?" {on=1; next} on && /^## / {exit} on' CHANGELOG.md > notes.md
+        run: awk -v v="${TAG#v}" '$0 ~ "^## \\[?"v"\\]?" {on=1; next} on && /^## / {exit} on' CHANGELOG.md > notes.md
       - name: Create or update the release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
-            gh release upload "$GITHUB_REF_NAME" dist-app/*.dmg --clobber
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist-app/*.dmg --clobber
           else
-            gh release create "$GITHUB_REF_NAME" dist-app/*.dmg --title "ZXO Control Panel $GITHUB_REF_NAME" --notes-file notes.md --verify-tag
+            gh release create "$TAG" dist-app/*.dmg --title "ZXO Control Panel $TAG" --notes-file notes.md --verify-tag
           fi
