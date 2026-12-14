@@ -1,0 +1,20 @@
+{
+  "Copied. Paste the prompt into an assistant opened in this project's folder.": "Copiado. Pega el prompt en un asistente abierto en la carpeta de este proyecto.",
+  "Opening Terminal with {tool} in the project folder.": "Abriendo Terminal con {tool} en la carpeta del proyecto.",
+  "Terminal could not be opened. The prompt is copied; paste it by hand.": "No se pudo abrir Terminal. El prompt está copiado; pégalo a mano.",
+  "First steps": "Primeros pasos",
+  "Connect your project": "Conecta tu proyecto",
+  "An AI assistant reads your project and fills the files this app works from. After three steps every tab shows your project.": "Un asistente de IA lee tu proyecto y rellena los archivos con los que trabaja esta aplicación. Tras tres pasos, cada pestaña muestra tu proyecto.",
+  "Close": "Cerrar",
+  "Choose the project folder": "Elige la carpeta del proyecto",
+  "The open project is “{name}”. If that is not the one, add your folder.": "El proyecto abierto es “{name}”. Si no es ese, añade tu carpeta.",
+  "Add a project": "Añadir un proyecto",
+  "Give the prompt to an assistant": "Da el prompt a un asistente",
+  "Open Claude Code, Codex, Gemini or ChatGPT in the project folder and paste the prompt. The assistant writes the files in": "Abre Claude Code, Codex, Gemini o ChatGPT en la carpeta del proyecto y pega el prompt. El asistente escribe los archivos en",
+  "Copy the prompt": "Copiar el prompt",
+  "Refresh": "Actualizar",
+  "When the assistant has finished, read the files again. You can correct any of them by hand later.": "Cuando el asistente haya terminado, vuelve a leer los archivos. Luego puedes corregir cualquiera a mano.",
+  "Hide the prompt": "Ocultar el prompt",
+  "Show the prompt": "Mostrar el prompt",
+  "The assistant is told not to write passwords and not to change your code. Deploys, pushes, database actions and guide commands always ask you first anyway.": "El asistente tiene indicado no escribir contraseñas ni cambiar tu código. Los despliegues, los push, las acciones de base de datos y los comandos de las guías siempre te preguntan antes de todos modos."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "rogal-bakery-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "panel": "node server.mjs --port 4320 --name Panel",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/check.mjs --build"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "_about": "The Marketing and sales tab. accounts: public profiles of the project (platform, handle) with follower counts by date. logs: CSV files with a date (YYYY-MM-DD) in the first column. funnel: the number of rows of a file, optionally only where a column contains one of the words. calendar: folders whose subfolders start with a date. documents: files to open.",
+  "accounts": [
+    {
+      "id": "instagram",
+      "platform": "instagram",
+      "handle": "rogal.bakery.example",
+      "history": [
+        {
+          "date": "2026-11-01",
+          "followers": 412
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 436
+        },
+        {
+          "date": "2026-12-01",
+          "followers": 471
+        },
+        {
+          "date": "2026-12-14",
+          "followers": 503
+        }
+      ]
+    },
+    {
+      "id": "tiktok",
+      "platform": "tiktok",
+      "handle": "rogal.bakery.example",
+      "history": [
+        {
+          "date": "2026-11-15",
+          "followers": 88
+        },
+        {
+          "date": "2026-12-14",
+          "followers": 131
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "platform": "youtube",
+      "handle": "rogalbakeryexample",
+      "history": []
+    },
+    {
+      "id": "github",
+      "platform": "github",
+      "handle": "octocat",
+      "history": []
+    }
+  ],
+  "funnel": [
+    {
+      "name": "Offers sent",
+      "file": "docs/sales/cafes.csv"
+    },
+    {
+      "name": "Replies",
+      "file": "docs/sales/cafes.csv",
+      "column": "reply",
+      "contains": [
+        "yes",
+        "not"
+      ]
+    },
+    {
+      "name": "Agreed to work together",
+      "file": "docs/sales/cafes.csv",
+      "column": "reply",
+      "contains": [
+        "yes"
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "name": "Posts",
+      "folder": "docs/posts"
+    }
+  ],
+  "logs": [
+    {
+      "id": "cafes",
+      "name": "Cafes",
+      "file": "docs/sales/cafes.csv",
+      "description": "Every cooperation offer sent."
+    }
+  ],
+  "documents": [
+    {
+      "name": "Post plan",
+      "file": "docs/post-plan.md"
+    },
+    {
+      "name": "Glossary",
+      "file": "docs/glossary.md"
+    }
+  ]
+}

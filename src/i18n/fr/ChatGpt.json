@@ -1,0 +1,21 @@
+{
+  "Import a newer export": "Importer un export plus récent",
+  "Import the data export": "Importer l’export de données",
+  "Data up to {date}": "Données jusqu’au {date}",
+  "Export data on chatgpt.com": "Exporter les données sur chatgpt.com",
+  "Choose your plan": "Choisissez votre forfait",
+  "ChatGPT does not tell other apps your plan, so it is chosen here.": "ChatGPT ne communique pas votre forfait aux autres applications, il se choisit donc ici.",
+  "messages sent": "messages envoyés",
+  "New conversations: {n}": "Nouvelles conversations : {n}",
+  "Import the data export to see your numbers.": "Importez l’export de données pour voir vos chiffres.",
+  "How to see your ChatGPT numbers": "Comment voir vos chiffres ChatGPT",
+  "On chatgpt.com open Settings → Data controls → Export data. ChatGPT emails you a link to a zip file.": "Sur chatgpt.com, ouvrez Paramètres → Contrôle des données → Exporter les données. ChatGPT vous envoie par e-mail un lien vers un fichier zip.",
+  "Download the zip and press “Import the data export” here.": "Téléchargez le zip et cliquez ici sur “Importer l’export de données”.",
+  "The file is read on this Mac only. Import a newer export whenever you want fresh numbers.": "Le fichier est lu uniquement sur ce Mac. Importez un export plus récent quand vous voulez des chiffres à jour.",
+  "Messages sent per day, last 30 days": "Messages envoyés par jour, 30 derniers jours",
+  "Models (all answers in the export)": "Modèles (toutes les réponses de l’export)",
+  "Answers: {n}": "Réponses : {n}",
+  "No answers in the export.": "Aucune réponse dans l’export.",
+  "Latest conversations": "Dernières conversations",
+  "Counted from your data export: {conversations} conversations, {sent} messages sent, from {first} to {last}. ChatGPT has no project folders on this Mac, so these are all your conversations.": "Compté à partir de votre export de données : conversations : {conversations}, messages envoyés : {sent}, du {first} au {last}. ChatGPT n’a pas de dossiers de projet sur ce Mac, ce sont donc toutes vos conversations."
+}

@@ -1,0 +1,31 @@
+{
+  "_about": "The Database tab. actions: id, name, description, cwd, command, group, dangerous (true = changes data, shown with a warning). Every action asks first.",
+  "description": "A sample orders database. The commands only print text, to show how the tab works.",
+  "migrations": "db/migrations",
+  "backups": "db/backups",
+  "links": [
+    {
+      "name": "Database docs",
+      "url": "https://example.com/database"
+    }
+  ],
+  "actions": [
+    {
+      "id": "status",
+      "group": "Local database",
+      "name": "Database status",
+      "description": "Shows whether the database answers.",
+      "cwd": ".",
+      "command": "echo \"Demo: put a command that shows the database status here.\""
+    },
+    {
+      "id": "reset",
+      "group": "Local database",
+      "name": "Rebuild the database from scratch",
+      "description": "Deletes local test data and applies the migrations.",
+      "cwd": ".",
+      "command": "echo \"Demo: put a command that rebuilds the database here.\"",
+      "dangerous": true
+    }
+  ]
+}

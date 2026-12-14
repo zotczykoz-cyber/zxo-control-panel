@@ -1,0 +1,21 @@
+{
+  "_about": "The Checks tab. They run without asking, so list only commands that change nothing.",
+  "checks": [
+    {
+      "id": "texts",
+      "name": "Site: texts",
+      "group": "Site",
+      "cwd": ".",
+      "command": "npm run check",
+      "description": "Whether any text on the site is empty."
+    },
+    {
+      "id": "node",
+      "name": "Node version",
+      "group": "Tools",
+      "cwd": ".",
+      "command": "node --version",
+      "description": "Which version of Node is installed."
+    }
+  ]
+}

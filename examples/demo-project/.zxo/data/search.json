@@ -1,0 +1,7 @@
+{
+  "_about": "Documents whose text the search (⌘K) looks through, from 3 letters on.",
+  "files": [
+    "docs/glossary.md",
+    "docs/post-plan.md"
+  ]
+}

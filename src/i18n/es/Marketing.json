@@ -1,0 +1,21 @@
+{
+  "Loading…": "Cargando…",
+  "This project has no marketing description. Create the file {file} with the fields: logs (CSV files with the date in the first column), funnel, calendar (folders whose subfolders start with a date), documents.": "Este proyecto no tiene descripción de marketing. Crea el archivo {file} con los campos: logs (archivos CSV con la fecha en la primera columna), funnel, calendar (carpetas cuyas subcarpetas empiezan por una fecha), documents.",
+  "Open the folder with the materials": "Abrir la carpeta con los materiales",
+  "Files: {n}": "Archivos: {n}",
+  "Edit": "Editar",
+  "Funnel: numbers since the start": "Embudo: cifras desde el inicio",
+  "Counted from the logs in the repository, so only what was written down in them.": "Se cuenta a partir de los registros del repositorio, así que solo lo que se anotó en ellos.",
+  "Posts: planned and recent": "Publicaciones: planificadas y recientes",
+  "From today": "Desde hoy",
+  "Earlier": "Anteriores",
+  "No folders with a date in the name.": "No hay carpetas con una fecha en el nombre.",
+  "The date comes from the name of the folder with the materials. What is really scheduled is shown in Business Suite and on LinkedIn.": "La fecha sale del nombre de la carpeta con los materiales. Lo que está realmente programado se ve en Business Suite y en LinkedIn.",
+  "Logs": "Registros",
+  "Show the latest entries": "Mostrar las últimas entradas",
+  "The file {file} is missing": "Falta el archivo {file}",
+  "{all} in total · {d7} in 7 days · {d30} in 30 days": "{all} en total · {d7} en 7 días · {d30} en 30 días",
+  "Last 30 days": "Últimos 30 días",
+  "Open the file": "Abrir el archivo",
+  "Latest entries: {n}. The whole log: the file icon on the right.": "Últimas entradas: {n}. El registro completo: el icono de archivo a la derecha."
+}

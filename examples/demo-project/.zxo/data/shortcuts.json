@@ -1,0 +1,34 @@
+{
+  "_about": "Shortcuts of the project in the AI tools tab: ready prompts (id, name, description, text) per tool.",
+  "claude": [
+    {
+      "id": "texts",
+      "name": "Polish the site texts",
+      "description": "Proofreading without changing the meaning.",
+      "text": "Read site/texts.mjs and suggest language fixes. Show the changes before saving."
+    },
+    {
+      "id": "post",
+      "name": "Friday post",
+      "description": "A draft that follows the plan.",
+      "text": "Using docs/post-plan.md, draft this Friday's post. Do not publish anything."
+    }
+  ],
+  "codex": [
+    {
+      "id": "prices",
+      "name": "Check the price list",
+      "description": "Every ordered item must have a price.",
+      "text": "Check that every item in panel/orders.mjs has a price in shared/prices.mjs. Report only; change nothing."
+    }
+  ],
+  "gemini": [],
+  "chatgpt": [
+    {
+      "id": "names",
+      "name": "Ideas for pastry names",
+      "description": "10 suggestions.",
+      "text": "Suggest 10 names for a new croissant with poppy seeds and orange zest. Keep them short."
+    }
+  ]
+}

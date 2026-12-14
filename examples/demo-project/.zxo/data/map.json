@@ -1,0 +1,124 @@
+{
+  "_about": "The Project map tab: what is responsible for what. Every topic has a plain description and the files a click opens. A file listed under two topics joins them on the map.",
+  "areas": [
+    {
+      "name": "Customer site",
+      "brand": "site",
+      "topics": [
+        {
+          "name": "Texts on the site",
+          "description": "Title, tagline, opening hours and the note about orders.",
+          "files": [
+            "site/texts.mjs"
+          ]
+        },
+        {
+          "name": "Colours and look",
+          "description": "The background, text and accent colour of the whole site.",
+          "files": [
+            "site/colors.css"
+          ]
+        },
+        {
+          "name": "Home page",
+          "description": "Puts the texts and the price list together.",
+          "files": [
+            "site/page.mjs",
+            "shared/prices.mjs"
+          ]
+        },
+        {
+          "name": "Local server",
+          "description": "A small server for previewing the site on your own computer.",
+          "files": [
+            "server.mjs",
+            "package.json"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Order panel",
+      "brand": "panel",
+      "topics": [
+        {
+          "name": "Order list",
+          "description": "What is ordered and for when.",
+          "files": [
+            "panel/orders.mjs",
+            "shared/prices.mjs"
+          ]
+        },
+        {
+          "name": "Printout for the bakers",
+          "description": "The sheet printed every morning.",
+          "files": [
+            "panel/print.mjs"
+          ]
+        },
+        {
+          "name": "Database",
+          "description": "The orders table and its changes.",
+          "files": [
+            "db/migrations/001_orders.sql"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Prices",
+      "brand": "shared",
+      "topics": [
+        {
+          "name": "Price list",
+          "description": "One list of prices used by the site and by the panel.",
+          "files": [
+            "shared/prices.mjs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sales and posts",
+      "brand": "marketing",
+      "topics": [
+        {
+          "name": "Cafes we write to",
+          "description": "The log of cooperation offers sent.",
+          "files": [
+            "docs/sales/cafes.csv"
+          ]
+        },
+        {
+          "name": "Posts",
+          "description": "The plan and the folders with finished posts.",
+          "files": [
+            "docs/post-plan.md",
+            "docs/posts"
+          ]
+        },
+        {
+          "name": "Glossary",
+          "description": "What we call things in our texts.",
+          "files": [
+            "docs/glossary.md",
+            "docs/this-file-is-missing.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Checks",
+      "brand": "tools",
+      "topics": [
+        {
+          "name": "Text check",
+          "description": "Looks for empty texts before a deploy.",
+          "files": [
+            "scripts/check.mjs"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "Loading…": "Wczytuję…",
+  "servers running": "serwerów działa",
+  "no server is running": "żaden serwer nie działa",
+  "Open": "Otwórz",
+  "running · port {port}": "działa · port {port}",
+  "starting…": "uruchamia się…",
+  "port {port}": "port {port}",
+  "Open {name} in the browser": "Otwórz {name} w przeglądarce",
+  "Open in the browser": "Otwórz w przeglądarce",
+  "Stop {name}": "Zatrzymaj {name}",
+  "Stop": "Zatrzymaj",
+  "Start {name}": "Uruchom {name}",
+  "Start": "Uruchom",
+  "This project has no servers yet.": "Ten projekt nie ma jeszcze serwerów.",
+  "Quit": "Zakończ"
+}

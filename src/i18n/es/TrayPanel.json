@@ -1,0 +1,17 @@
+{
+  "Loading…": "Cargando…",
+  "servers running": "servidores en marcha",
+  "no server is running": "ningún servidor en marcha",
+  "Open": "Abrir",
+  "running · port {port}": "en marcha · puerto {port}",
+  "starting…": "iniciando…",
+  "port {port}": "puerto {port}",
+  "Open {name} in the browser": "Abrir {name} en el navegador",
+  "Open in the browser": "Abrir en el navegador",
+  "Stop {name}": "Detener {name}",
+  "Stop": "Detener",
+  "Start {name}": "Iniciar {name}",
+  "Start": "Iniciar",
+  "This project has no servers yet.": "Este proyecto aún no tiene servidores.",
+  "Quit": "Salir"
+}

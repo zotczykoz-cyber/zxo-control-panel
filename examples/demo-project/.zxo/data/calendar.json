@@ -1,0 +1,45 @@
+{
+  "_about": "Calendar of the project: meetings, plans and deadlines. kind: meeting, plan, deadline or other. The app also shows posts, log entries, commits and AI sessions without this file.",
+  "events": [
+    {
+      "id": "flour-supplier",
+      "date": "2026-12-15",
+      "time": "09:30",
+      "title": "Call with the flour supplier",
+      "kind": "meeting",
+      "details": "Ask about the price of rye flour from January."
+    },
+    {
+      "id": "christmas-menu",
+      "date": "2026-12-17",
+      "time": "",
+      "title": "Christmas menu on the site",
+      "kind": "plan",
+      "details": "Texts and prices for poppy seed cake and gingerbread."
+    },
+    {
+      "id": "cafe-tasting",
+      "date": "2026-12-18",
+      "time": "14:00",
+      "title": "Tasting at Clock Tower Cafe",
+      "kind": "meeting",
+      "details": "Bring croissants and the price list."
+    },
+    {
+      "id": "orders-close",
+      "date": "2026-12-21",
+      "time": "18:00",
+      "title": "Last day for Christmas cake orders",
+      "kind": "deadline",
+      "details": ""
+    },
+    {
+      "id": "inventory",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "Year-end stock count",
+      "kind": "other",
+      "details": ""
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "Tasks": "Tareas",
+  "{n} to do": "{n} por hacer",
+  "New task, then Enter": "Nueva tarea y Enter",
+  "Delete the task": "Eliminar la tarea",
+  "Project: {name}": "Proyecto: {name}",
+  "General": "General",
+  "Shared by all projects.": "Compartido por todos los proyectos.",
+  "Only for this project.": "Solo para este proyecto.",
+  "Notes folder": "Carpeta de notas",
+  "Notes": "Notas",
+  "New": "Nueva",
+  "Untitled": "Sin título",
+  "No notes yet. Click “New”.": "Aún no hay notas. Haz clic en «Nueva».",
+  "The first line is the title.": "La primera línea es el título.",
+  "Saved.": "Guardado.",
+  "Saving…": "Guardando…",
+  "Move to Trash": "Mover a la papelera",
+  "Write here…": "Escribe aquí…",
+  "Pick a note from the list or click “New”.": "Elige una nota de la lista o haz clic en «Nueva»."
+}

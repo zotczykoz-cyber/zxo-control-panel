@@ -1,0 +1,21 @@
+{
+  "Import a newer export": "Importar una exportación más reciente",
+  "Import the data export": "Importar la exportación de datos",
+  "Data up to {date}": "Datos hasta el {date}",
+  "Export data on chatgpt.com": "Exportar datos en chatgpt.com",
+  "Choose your plan": "Elige tu plan",
+  "ChatGPT does not tell other apps your plan, so it is chosen here.": "ChatGPT no comunica tu plan a otras apps, así que se elige aquí.",
+  "messages sent": "mensajes enviados",
+  "New conversations: {n}": "Conversaciones nuevas: {n}",
+  "Import the data export to see your numbers.": "Importa la exportación de datos para ver tus cifras.",
+  "How to see your ChatGPT numbers": "Cómo ver tus cifras de ChatGPT",
+  "On chatgpt.com open Settings → Data controls → Export data. ChatGPT emails you a link to a zip file.": "En chatgpt.com abre Configuración → Controles de datos → Exportar datos. ChatGPT te envía por correo un enlace a un archivo zip.",
+  "Download the zip and press “Import the data export” here.": "Descarga el zip y pulsa aquí “Importar la exportación de datos”.",
+  "The file is read on this Mac only. Import a newer export whenever you want fresh numbers.": "El archivo se lee solo en este Mac. Importa una exportación más reciente cuando quieras cifras actualizadas.",
+  "Messages sent per day, last 30 days": "Mensajes enviados por día, últimos 30 días",
+  "Models (all answers in the export)": "Modelos (todas las respuestas de la exportación)",
+  "Answers: {n}": "Respuestas: {n}",
+  "No answers in the export.": "No hay respuestas en la exportación.",
+  "Latest conversations": "Últimas conversaciones",
+  "Counted from your data export: {conversations} conversations, {sent} messages sent, from {first} to {last}. ChatGPT has no project folders on this Mac, so these are all your conversations.": "Contado a partir de tu exportación de datos: conversaciones: {conversations}, mensajes enviados: {sent}, del {first} al {last}. ChatGPT no tiene carpetas de proyecto en este Mac, así que son todas tus conversaciones."
+}

@@ -1,0 +1,46 @@
+{
+  "_about": "Servers shown in the Servers tab. cwd is counted from the project root. start = the command that starts it, url = the address to open, files = what is worth having at hand. previewOnly: true = the app only shows whether the port answers.",
+  "servers": [
+    {
+      "id": "site",
+      "name": "Bakery site",
+      "brand": "site",
+      "port": 4310,
+      "cwd": ".",
+      "start": "npm run dev",
+      "url": "http://localhost:4310",
+      "description": "The site for customers. Texts are in site/texts.mjs, colours in site/colors.css.",
+      "files": [
+        "server.mjs",
+        "site/texts.mjs",
+        "site/colors.css"
+      ]
+    },
+    {
+      "id": "panel",
+      "name": "Order panel",
+      "brand": "panel",
+      "port": 4320,
+      "cwd": ".",
+      "start": "npm run panel",
+      "url": "http://localhost:4320",
+      "description": "The staff panel with today's orders.",
+      "files": [
+        "panel/orders.mjs"
+      ]
+    },
+    {
+      "id": "database",
+      "name": "Local database",
+      "brand": "tools",
+      "port": 5432,
+      "cwd": ".",
+      "url": "http://localhost:5432",
+      "previewOnly": true,
+      "description": "A database started outside the app. Here you only see whether its port answers.",
+      "files": [
+        "db/migrations"
+      ]
+    }
+  ]
+}

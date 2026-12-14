@@ -1,0 +1,48 @@
+{
+  "_about": "Live sites shown in the Sites and domains tab. build and deploy are commands run in cwd; deploy always asks first. In this demo the addresses are domains reserved for examples and the commands send nothing.",
+  "sites": [
+    {
+      "id": "site",
+      "name": "Bakery site",
+      "brand": "site",
+      "url": "https://example.com",
+      "cwd": ".",
+      "build": "npm run build",
+      "deploy": "echo \"Demo: put your own deploy command here.\"",
+      "files": [
+        "site/texts.mjs",
+        "site/colors.css"
+      ]
+    },
+    {
+      "id": "panel",
+      "name": "Order panel",
+      "brand": "panel",
+      "url": "https://example.org",
+      "cwd": ".",
+      "build": "npm run build",
+      "deploy": "echo \"Demo: put your own deploy command here.\"",
+      "note": "Deploy after 3 pm, when nobody is taking orders.",
+      "files": [
+        "panel/orders.mjs"
+      ]
+    },
+    {
+      "id": "blog",
+      "name": "Recipe blog",
+      "brand": "blog",
+      "url": "https://example.net",
+      "files": []
+    }
+  ],
+  "links": [
+    {
+      "name": "Hosting",
+      "url": "https://example.com/hosting"
+    },
+    {
+      "name": "Domain",
+      "url": "https://example.com/domain"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Reading…": "Lecture…",
+  "Public repositories: {repos} · stars: {stars}": "Dépôts publics : {repos} · étoiles : {stars}",
+  "followers on {date}": "abonnés au {date}",
+  "No numbers yet": "Pas encore de chiffres",
+  "Followers over time": "Abonnés au fil du temps",
+  "Followers today": "Abonnés aujourd’hui",
+  "Fetch": "Récupérer",
+  "Profile": "Profil",
+  "Statistics": "Statistiques",
+  "Accounts": "Comptes",
+  "Platform": "Plateforme",
+  "Account {hint} or address": "Compte : {hint} ou adresse",
+  "name": "nom",
+  "profile address": "adresse du profil",
+  "user name": "nom d’utilisateur",
+  "Add the account": "Ajouter le compte",
+  "Only the public profile is stored, never a password. Numbers are written down by you; GitHub numbers can be fetched.": "Seul le profil public est enregistré, jamais un mot de passe. Vous notez les chiffres vous-même ; ceux de GitHub peuvent être récupérés.",
+  "Sales and posts": "Ventes et publications"
+}

@@ -1,0 +1,19 @@
+{
+  "share a file": "comparten un archivo",
+  "one uses the other": "una usa la otra",
+  "file used in more than one place": "archivo usado en más de un lugar",
+  "Project map": "Mapa del proyecto",
+  "{n} shared": "archivos compartidos: {n}",
+  "{n} uses": "usos: {n}",
+  "{topics} topics · {files} files": "temas: {topics} · archivos: {files}",
+  "{n} files": "archivos: {n}",
+  "This path does not exist on disk.": "Esta ruta no existe en el disco.",
+  "Click: open. Alt + click: show in Finder.": "Clic: abrir. Alt + clic: mostrar en Finder.",
+  "Go to the area “{name}”": "Ir al área “{name}”",
+  "Topics": "Temas",
+  "Files and folders": "Archivos y carpetas",
+  "Tied to other areas": "Vinculado a otras áreas",
+  "All areas": "Todas las áreas",
+  "Every tile is an area of the project. Click one to see its topics and files.": "Cada mosaico es un área del proyecto. Haz clic en uno para ver sus temas y archivos.",
+  "Reading which files use which…": "Leyendo qué archivos usan cuáles…"
+}

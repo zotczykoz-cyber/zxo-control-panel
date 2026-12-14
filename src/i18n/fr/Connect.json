@@ -1,0 +1,20 @@
+{
+  "Copied. Paste the prompt into an assistant opened in this project's folder.": "Copié. Collez le prompt dans un assistant ouvert dans le dossier de ce projet.",
+  "Opening Terminal with {tool} in the project folder.": "Ouverture de Terminal avec {tool} dans le dossier du projet.",
+  "Terminal could not be opened. The prompt is copied; paste it by hand.": "Impossible d’ouvrir Terminal. Le prompt est copié ; collez-le à la main.",
+  "First steps": "Premiers pas",
+  "Connect your project": "Connectez votre projet",
+  "An AI assistant reads your project and fills the files this app works from. After three steps every tab shows your project.": "Un assistant IA lit votre projet et remplit les fichiers dont cette application se sert. Après trois étapes, chaque onglet affiche votre projet.",
+  "Close": "Fermer",
+  "Choose the project folder": "Choisissez le dossier du projet",
+  "The open project is “{name}”. If that is not the one, add your folder.": "Le projet ouvert est “{name}”. Si ce n’est pas le bon, ajoutez votre dossier.",
+  "Add a project": "Ajouter un projet",
+  "Give the prompt to an assistant": "Donnez le prompt à un assistant",
+  "Open Claude Code, Codex, Gemini or ChatGPT in the project folder and paste the prompt. The assistant writes the files in": "Ouvrez Claude Code, Codex, Gemini ou ChatGPT dans le dossier du projet et collez le prompt. L’assistant écrit les fichiers dans",
+  "Copy the prompt": "Copier le prompt",
+  "Refresh": "Actualiser",
+  "When the assistant has finished, read the files again. You can correct any of them by hand later.": "Quand l’assistant a terminé, relisez les fichiers. Vous pourrez corriger chacun d’eux à la main plus tard.",
+  "Hide the prompt": "Masquer le prompt",
+  "Show the prompt": "Afficher le prompt",
+  "The assistant is told not to write passwords and not to change your code. Deploys, pushes, database actions and guide commands always ask you first anyway.": "L’assistant a pour consigne de ne pas écrire de mots de passe et de ne pas modifier votre code. Les déploiements, les push, les actions sur la base de données et les commandes des guides vous demandent de toute façon toujours votre accord."
+}

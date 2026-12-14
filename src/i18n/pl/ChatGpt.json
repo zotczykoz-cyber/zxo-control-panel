@@ -1,0 +1,21 @@
+{
+  "Import a newer export": "Wczytaj nowszy eksport",
+  "Import the data export": "Wczytaj eksport danych",
+  "Data up to {date}": "Dane do {date}",
+  "Export data on chatgpt.com": "Eksport danych na chatgpt.com",
+  "Choose your plan": "Wybierz swój plan",
+  "ChatGPT does not tell other apps your plan, so it is chosen here.": "ChatGPT nie przekazuje innym aplikacjom informacji o planie, dlatego wybierasz go tutaj.",
+  "messages sent": "wysłane wiadomości",
+  "New conversations: {n}": "Nowe rozmowy: {n}",
+  "Import the data export to see your numbers.": "Wczytaj eksport danych, żeby zobaczyć swoje liczby.",
+  "How to see your ChatGPT numbers": "Jak zobaczyć swoje liczby z ChatGPT",
+  "On chatgpt.com open Settings → Data controls → Export data. ChatGPT emails you a link to a zip file.": "Na chatgpt.com otwórz Ustawienia → Kontrola danych → Eksportuj dane. ChatGPT wyśle Ci mailem link do pliku zip.",
+  "Download the zip and press “Import the data export” here.": "Pobierz plik zip i kliknij tutaj „Wczytaj eksport danych”.",
+  "The file is read on this Mac only. Import a newer export whenever you want fresh numbers.": "Plik jest czytany tylko na tym Macu. Wczytaj nowszy eksport, kiedy chcesz świeże liczby.",
+  "Messages sent per day, last 30 days": "Wysłane wiadomości dziennie, ostatnie 30 dni",
+  "Models (all answers in the export)": "Modele (wszystkie odpowiedzi w eksporcie)",
+  "Answers: {n}": "Odpowiedzi: {n}",
+  "No answers in the export.": "W eksporcie nie ma odpowiedzi.",
+  "Latest conversations": "Ostatnie rozmowy",
+  "Counted from your data export: {conversations} conversations, {sent} messages sent, from {first} to {last}. ChatGPT has no project folders on this Mac, so these are all your conversations.": "Policzone z Twojego eksportu danych: rozmowy: {conversations}, wysłane wiadomości: {sent}, od {first} do {last}. ChatGPT nie ma folderów projektów na tym Macu, więc to wszystkie Twoje rozmowy."
+}

@@ -1,0 +1,20 @@
+{
+  "Copied. Paste the prompt into an assistant opened in this project's folder.": "Skopiowano. Wklej polecenie do asystenta otwartego w folderze tego projektu.",
+  "Opening Terminal with {tool} in the project folder.": "Otwieram Terminal z {tool} w folderze projektu.",
+  "Terminal could not be opened. The prompt is copied; paste it by hand.": "Nie udało się otworzyć Terminala. Polecenie jest skopiowane, wklej je ręcznie.",
+  "First steps": "Pierwsze kroki",
+  "Connect your project": "Podłącz swój projekt",
+  "An AI assistant reads your project and fills the files this app works from. After three steps every tab shows your project.": "Asystent AI czyta Twój projekt i wypełnia pliki, z których korzysta ta aplikacja. Po trzech krokach każda zakładka pokazuje Twój projekt.",
+  "Close": "Zamknij",
+  "Choose the project folder": "Wybierz folder projektu",
+  "The open project is “{name}”. If that is not the one, add your folder.": "Otwarty projekt to „{name}”. Jeśli to nie ten, dodaj swój folder.",
+  "Add a project": "Dodaj projekt",
+  "Give the prompt to an assistant": "Daj polecenie asystentowi",
+  "Open Claude Code, Codex, Gemini or ChatGPT in the project folder and paste the prompt. The assistant writes the files in": "Otwórz Claude Code, Codex, Gemini albo ChatGPT w folderze projektu i wklej polecenie. Asystent zapisze pliki w",
+  "Copy the prompt": "Kopiuj polecenie",
+  "Refresh": "Odśwież",
+  "When the assistant has finished, read the files again. You can correct any of them by hand later.": "Gdy asystent skończy, wczytaj pliki jeszcze raz. Każdy z nich możesz później poprawić ręcznie.",
+  "Hide the prompt": "Ukryj polecenie",
+  "Show the prompt": "Pokaż polecenie",
+  "The assistant is told not to write passwords and not to change your code. Deploys, pushes, database actions and guide commands always ask you first anyway.": "Asystent ma zakaz zapisywania haseł i zmieniania Twojego kodu. Wdrożenia, wysyłanie zmian, akcje bazy i polecenia z instrukcji i tak zawsze najpierw pytają Cię o zgodę."
+}

@@ -1,0 +1,40 @@
+{
+  "_about": "The Links and accounts tab. groups: links to dashboards. accounts: where account files are kept (the app only shows whether the file exists; it never reads it).",
+  "groups": [
+    {
+      "name": "Sites",
+      "links": [
+        {
+          "name": "Bakery site",
+          "url": "https://example.com"
+        },
+        {
+          "name": "Order panel",
+          "url": "https://example.org",
+          "description": "Staff only."
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "links": [
+        {
+          "name": "Hosting",
+          "url": "https://example.com/hosting",
+          "description": "Deploys of the site."
+        },
+        {
+          "name": "Statistics",
+          "url": "https://example.com/statistics"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Test accounts",
+      "file": "db/.test-accounts",
+      "description": "A file kept out of Git. The demo does not have it."
+    }
+  ]
+}
