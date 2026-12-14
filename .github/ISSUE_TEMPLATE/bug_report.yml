@@ -1,0 +1,45 @@
+name: Bug report
+description: Something does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. Please do not paste passwords, keys or private project data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open the Calendar tab\n2. …"
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in the release name, or `version` in package.json.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac (Apple silicon or Intel)
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: How you run it
+      options:
+        - Downloaded disk image (.dmg)
+        - Built from source (npm run app)
+        - npm run dev
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshot or log
+      description: A screenshot of the demo project is best. The app writes no log file; Terminal output of `npm run dev` helps.

@@ -1,0 +1,22 @@
+name: Idea
+description: A new tab, a new data source, a better way to do something.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: The job you are trying to get done, in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could the app help?
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: The app's rules
+      options:
+        - label: The idea keeps the app local (nothing sent anywhere without a button press) and never stores passwords or tokens.
+          required: true

@@ -8,6 +8,7 @@ Thanks for looking. This is a small project with one maintainer, so short, focus
 npm install
 npm run dev        # build the window and open it in Electron
 npm run typecheck  # must pass before a pull request
+npm test           # must pass too
 ```
 
 Test on a separate data folder, not on your real notes:
@@ -36,3 +37,9 @@ Then add `examples/demo-project` with the project switch.
 ## Reporting a problem
 
 Open an issue with what you did, what you expected and what happened, plus the macOS and Node versions. Do not paste secrets or private project data into issues.
+
+## Releases
+
+The maintainer updates `CHANGELOG.md`, sets `version` in `package.json`, and pushes a tag such as `v0.4.0`. GitHub Actions then builds disk images for Apple silicon and Intel Macs and attaches them to the release.
+
+By taking part you agree to the [code of conduct](CODE_OF_CONDUCT.md). Security problems: see [SECURITY.md](SECURITY.md).

@@ -1,7 +1,7 @@
 {
   "name": "zxo-control-panel",
   "productName": "ZXO Control Panel",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "A local control panel for your projects on macOS: servers, sites, project map, guides, Git, AI tools, notes.",
   "main": "electron/main.cjs",
@@ -11,7 +11,9 @@
     "typecheck": "tsc --noEmit",
     "app": "vite build && node scripts/pack.mjs",
     "icon": "electron scripts/icon.cjs",
-    "brand": "electron scripts/brand.cjs"
+    "brand": "electron scripts/brand.cjs",
+    "test": "node --test test/*.test.cjs",
+    "dist": "vite build && node scripts/pack.mjs --dmg"
   },
   "dependencies": {},
   "devDependencies": {

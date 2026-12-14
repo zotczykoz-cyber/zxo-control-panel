@@ -13,7 +13,11 @@ Lokalny panel sterowania projektami na Maca. Jedno okno (i ikona w pasku menu) z
 - Wdrożenie, push, akcje bazy i polecenia z instrukcji zawsze pytają o potwierdzenie. Aplikacja nie czyta haseł.
 - Cztery języki: angielski, polski, hiszpański i francuski (Ustawienia).
 
-## Instalacja
+## Pobieranie
+
+Plik `.dmg` dla swojego Maca (Apple silicon: `arm64`, Intel: `x64`) pobierzesz z [najnowszego wydania](https://github.com/zotczykoz-cyber/zxo-control-panel/releases/latest). Otwórz go i przeciągnij aplikację do Programów. Aplikacja nie jest jeszcze podpisana certyfikatem Apple, więc za pierwszym razem kliknij ją prawym przyciskiem w Finderze, wybierz „Otwórz” i potwierdź (albo: Ustawienia systemowe → Prywatność i ochrona → „Otwórz mimo to”).
+
+## Instalacja ze źródeł
 
 Potrzebne: macOS i Node.js 20 lub nowszy.
 

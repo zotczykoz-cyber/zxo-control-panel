@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/zotczykoz-cyber/zxo-control-panel/releases/latest"><img src="https://img.shields.io/github/v/release/zotczykoz-cyber/zxo-control-panel?style=flat&amp;color=2563eb&amp;label=download" alt="Latest release" /></a>
+  &nbsp;
+  <a href="https://github.com/zotczykoz-cyber/zxo-control-panel/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/zotczykoz-cyber/zxo-control-panel/ci.yml?branch=main&amp;style=flat&amp;label=CI" alt="CI" /></a>
+  &nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f?style=flat&amp;logo=github&amp;logoColor=white" alt="MIT License" /></a>
   &nbsp;
   <img src="https://img.shields.io/badge/macOS-only-24292f?style=flat&amp;logo=apple&amp;logoColor=white" alt="macOS" />
@@ -36,7 +40,8 @@ You do not fill it in by hand. Add your project folder, give the ready prompt to
 
 ## Contents
 
-- [Install](#install)
+- [Download](#download)
+- [Install from source](#install-from-source)
 - [Connect your own project](#connect-your-own-project)
 - [A tour of the app](#a-tour-of-the-app)
 - [How it works](#how-it-works)
@@ -51,7 +56,22 @@ You do not fill it in by hand. Add your project folder, give the ready prompt to
 - [FAQ](#faq)
 - [License](#license)
 
-## Install
+## Download
+
+Get the disk image for your Mac from the [latest release](https://github.com/zotczykoz-cyber/zxo-control-panel/releases/latest):
+
+| Your Mac | File |
+|---|---|
+| Apple silicon (M1 and newer) | `ZXO-Control-Panel-<version>-arm64.dmg` |
+| Intel | `ZXO-Control-Panel-<version>-x64.dmg` |
+
+Open the disk image and drag **ZXO Control Panel** to Applications.
+
+The app is not signed with an Apple Developer certificate yet, so macOS stops the first start with a warning that it cannot check the developer. Open it once like this: in Finder, right-click the app in Applications, choose **Open**, then **Open** again. On newer macOS versions, if there is no Open button: try to start it once, then go to **System Settings → Privacy & Security** and press **Open Anyway**. After that it starts normally.
+
+On the first start the app opens a demo project, so every tab already shows something.
+
+## Install from source
 
 You need macOS and Node.js 20 or newer.
 
@@ -68,7 +88,7 @@ npm run dev
 npm run app
 ```
 
-This builds `ZXO Control Panel.app` and copies it to `/Applications`. The build is not signed or notarised; it is meant for the Mac it was built on. On the first start the app opens the demo project, so every tab already shows something.
+This builds `ZXO Control Panel.app` and copies it to `/Applications`. On the first start the app opens the demo project, so every tab already shows something.
 
 <details>
 <summary><b>Other commands</b></summary>
@@ -76,6 +96,8 @@ This builds `ZXO Control Panel.app` and copies it to `/Applications`. The build 
 | Command | What it does |
 |---|---|
 | `npm run typecheck` | Checks the TypeScript code. |
+| `npm test` | Runs the tests: data files, CSV, map lines, calendar, social accounts, ChatGPT export, guides, translations. |
+| `npm run dist` | Builds a disk image to share, in `dist-app/` (add `-- --arch=x64` for Intel Macs). |
 | `npm run build` | Builds the window into `dist/` without opening it. |
 | `npm run icon` | Redraws the app icon (`icon-1024.png`). |
 | `npm run brand` | Redraws the README wordmark and banner from the screenshots in `docs/screenshots`. |
@@ -318,6 +340,7 @@ If you are an AI assistant, read [`AGENTS.md`](AGENTS.md). It covers both jobs: 
 
 | Path | What |
 |---|---|
+| `electron/lib.cjs` | Logic without Electron (data keys, CSV, map lines, calendar events, social accounts, ChatGPT export, guides), tested in `test/`. |
 | `electron/main.cjs` | Main process: projects, settings, data files, commands, site checks, Git, notes, AI tools, calendar, social accounts, map lines, menu bar panel. |
 | `electron/preload.cjs` | The bridge the window uses, `window.centrum`. |
 | `electron/data-format.md` | The project data format; also the body of the "Connect your project" prompt. |
@@ -336,7 +359,7 @@ Take a screenshot without clicking, on a test data folder:
 CENTRUM_HOME=/tmp/zxo-test CENTRUM_SHOT=/tmp/shot.png CENTRUM_TAB="Calendar" CENTRUM_WAIT=8000 npx electron .
 ```
 
-Built with Electron, React, TypeScript, Vite and lucide icons. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Built with Electron, React, TypeScript, Vite and lucide icons. The logic that does not need Electron lives in `electron/lib.cjs` and is covered by `npm test`; every push runs the type check, the tests and a build on GitHub Actions, and every version tag publishes disk images. See [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md) and [SECURITY.md](SECURITY.md).
 
 ## FAQ
 
