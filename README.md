@@ -40,8 +40,10 @@ You do not fill it in by hand. Add your project folder, give the ready prompt to
 
 ## Contents
 
-- [Download](#download)
-- [Install from source](#install-from-source)
+- [Getting started](#getting-started)
+  - [Option A: download the app](#option-a-download-the-app)
+  - [Option B: build it from source](#option-b-build-it-from-source)
+  - [If something does not work](#if-something-does-not-work)
 - [Connect your own project](#connect-your-own-project)
 - [A tour of the app](#a-tour-of-the-app)
 - [How it works](#how-it-works)
@@ -56,51 +58,178 @@ You do not fill it in by hand. Add your project folder, give the ready prompt to
 - [FAQ](#faq)
 - [License](#license)
 
-## Download
+## Getting started
 
-Get the disk image for your Mac from the [latest release](https://github.com/zotczykoz-cyber/zxo-control-panel/releases/latest):
+There are two ways to run the app. Pick one.
+
+| | Download the app | Build it from source |
+|---|---|---|
+| For | Anyone who wants to use it | Developers who want to change it or run the newest code |
+| You need | A Mac | A Mac, Git and Node.js 20 or newer |
+| Time | About 2 minutes | About 5 minutes |
+
+### Option A: download the app
+
+**Step 1. Check which Mac you have.**
+Click the Apple menu  → **About This Mac**. If the line "Chip" says **Apple M1, M2, M3** or newer, you have Apple silicon. If it says "Processor" with **Intel**, you have an Intel Mac.
+
+**Step 2. Download the disk image.**
+Open the [latest release](https://github.com/zotczykoz-cyber/zxo-control-panel/releases/latest) and, under **Assets**, download the file for your Mac:
 
 | Your Mac | File |
 |---|---|
 | Apple silicon (M1 and newer) | `ZXO-Control-Panel-<version>-arm64.dmg` |
 | Intel | `ZXO-Control-Panel-<version>-x64.dmg` |
 
-Open the disk image and drag **ZXO Control Panel** to Applications.
+**Step 3. Install it.**
+Double-click the downloaded `.dmg` file. In the window that opens, drag **ZXO Control Panel** onto the **Applications** folder. Then eject the disk image (the ⏏ button next to it in Finder's sidebar).
 
-The app is not signed with an Apple Developer certificate yet, so macOS stops the first start with a warning that it cannot check the developer. Open it once like this: in Finder, right-click the app in Applications, choose **Open**, then **Open** again. On newer macOS versions, if there is no Open button: try to start it once, then go to **System Settings → Privacy & Security** and press **Open Anyway**. After that it starts normally.
+**Step 4. Open it the first time.**
+The app is not signed with an Apple Developer certificate yet, so macOS asks once before it opens it:
 
-On the first start the app opens a demo project, so every tab already shows something.
+1. Open **Applications** in Finder.
+2. Right-click (or Control-click) **ZXO Control Panel** and choose **Open**.
+3. In the message that says macOS cannot check the developer, click **Open**.
 
-## Install from source
+If there is no **Open** button: close the message, open **System Settings → Privacy & Security**, scroll down to the line about ZXO Control Panel and click **Open Anyway**, then confirm. From then on the app starts normally, from the Dock, Launchpad or Spotlight.
 
-You need macOS and Node.js 20 or newer.
+**Step 5. Look around.**
+The app opens a made-up demo project, a bakery, so every tab already shows something. An hourglass icon also appears in the menu bar at the top of the screen: click it to start and stop servers without opening the window. Then [connect your own project](#connect-your-own-project).
+
+### Option B: build it from source
+
+**Step 1. Install Git.**
+Open **Terminal** (Applications → Utilities → Terminal) and run:
+
+```bash
+xcode-select --install
+```
+
+A window offers to install the Command Line Tools; click **Install**. If it says they are already installed, go on.
+
+**Step 2. Install Node.js 20 or newer.**
+Download the **LTS** installer from [nodejs.org](https://nodejs.org) and run it, or, if you use Homebrew, run `brew install node`. Then check the version in a new Terminal window:
+
+```bash
+node --version
+```
+
+It must print `v20` or higher.
+
+**Step 3. Download the code.**
 
 ```bash
 git clone https://github.com/zotczykoz-cyber/zxo-control-panel.git
 cd zxo-control-panel
+```
+
+**Step 4. Install what the app needs.**
+
+```bash
 npm install
+```
+
+This downloads Electron and the other tools into the `node_modules` folder. It takes a minute or two the first time.
+
+**Step 5. Start the app.**
+
+```bash
 npm run dev
 ```
 
-`npm run dev` builds the window and opens it in Electron. For a real app in the Dock and the menu bar:
+The window opens with the demo project. To stop it, quit the app (⌘Q) or press Ctrl + C in Terminal.
+
+**Step 6 (optional). Install it as a real app.**
 
 ```bash
 npm run app
 ```
 
-This builds `ZXO Control Panel.app` and copies it to `/Applications`. On the first start the app opens the demo project, so every tab already shows something.
+This builds **ZXO Control Panel.app** for your Mac and copies it to Applications, with its own icon in the Dock and in the menu bar. Quit the running app first if it is open. Because you built it yourself, macOS does not ask for confirmation.
+
+**Updating later.** In the same folder:
+
+```bash
+git pull
+npm install
+npm run app
+```
 
 <details>
-<summary><b>Other commands</b></summary>
+<summary><b>All commands</b></summary>
 
 | Command | What it does |
 |---|---|
+| `npm run dev` | Builds the window and opens the app from the source folder. |
+| `npm run app` | Builds `ZXO Control Panel.app` for this Mac and copies it to Applications. |
 | `npm run typecheck` | Checks the TypeScript code. |
 | `npm test` | Runs the tests: data files, CSV, map lines, calendar, social accounts, ChatGPT export, guides, translations. |
 | `npm run dist` | Builds a disk image to share, in `dist-app/` (add `-- --arch=x64` for Intel Macs). |
 | `npm run build` | Builds the window into `dist/` without opening it. |
 | `npm run icon` | Redraws the app icon (`icon-1024.png`). |
 | `npm run brand` | Redraws the README wordmark and banner from the screenshots in `docs/screenshots`. |
+
+</details>
+
+### Optional: the AI tools
+
+The app works without any AI tool. To use the "Run" buttons and see usage and conversations, install the command-line tools you use (each needs its own account) and sign in once in Terminal:
+
+| Tool | Install | Then run once |
+|---|---|---|
+| Claude Code | `npm install -g @anthropic-ai/claude-code` | `claude` |
+| Codex | `npm install -g @openai/codex` | `codex` |
+| Gemini CLI | `npm install -g @google/gemini-cli` | `gemini` |
+
+In the **AI** tab a green dot next to a tool means the app found it. ChatGPT needs nothing installed; see [AI tools](#ai-tools) for its numbers.
+
+### If something does not work
+
+<details>
+<summary><b>"ZXO Control Panel cannot be opened because the developer cannot be verified"</b></summary>
+
+Open it with right-click → **Open**, or use **System Settings → Privacy & Security → Open Anyway**, as in step 4 of option A. macOS asks only once.
+
+</details>
+
+<details>
+<summary><b>"ZXO Control Panel is damaged and can't be opened"</b></summary>
+
+macOS sometimes says this about downloaded apps that are not signed. Move the app to Applications first, then run this in Terminal and open it again:
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/ZXO Control Panel.app"
+```
+
+</details>
+
+<details>
+<summary><b><code>npm install</code> or <code>npm run dev</code> fails</b></summary>
+
+- Check `node --version`: it must be 20 or newer. Install a newer version from [nodejs.org](https://nodejs.org).
+- Delete the `node_modules` folder and run `npm install` again.
+- Make sure you are inside the `zxo-control-panel` folder (`cd zxo-control-panel`).
+
+</details>
+
+<details>
+<summary><b>A "Run" button opens Terminal, but it says "command not found"</b></summary>
+
+The AI tool is not installed, or Terminal cannot find it. Install it as in [the AI tools](#optional-the-ai-tools), open a new Terminal window and try `claude`, `codex` or `gemini` there first.
+
+</details>
+
+<details>
+<summary><b>A server does not start</b></summary>
+
+Open the server's row in the **Servers** tab to read its log. Most often the port is taken by another program, or the project needs `npm install` in its own folder first. The command the app runs is shown in the row, so you can also try it in Terminal.
+
+</details>
+
+<details>
+<summary><b>How do I quit or remove the app?</b></summary>
+
+Quit with ⌘Q, or from the menu bar icon → **Quit**. Servers started from the app stop when it quits. To remove it, delete **ZXO Control Panel** from Applications and, if you want to remove your notes and settings too, the folder `~/Documents/ZXO Control Panel`. Your projects and their `.zxo` folders are not touched.
 
 </details>
 
